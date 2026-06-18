@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>CountEr</title>
+        <link rel="stylesheet" href="index.css">
+    </head>
+    <body>
+        <div class="container">
+
+            <div class="logo">
+                <img class="CountEr-Logo" src="assets/Logo.png" alt="logo">
+            </div>
+
+            <div class="counter">
+                <button class="counter__button" onclick="changeCount(-1)">−</button>
+
+                <div class="counter__display">
+                    <div class="counter__value" id="countDisplay">0</div>
+                    <div class="counter__underline"></div>
+                </div>
+
+                <button class="counter__button" onclick="changeCount(1)">+</button>
+            </div>
+
+            <div class="action-buttons">
+                <button class="action-button" onclick="saveCount()">💾 Save</button>
+                <button class="action-button" onclick="resetCount()">🔄 Reset</button>
+                <button class="action-button" onclick="loadCount()">📂 Load</button>
+            </div>
+
+        </div>
+
+        <script src="index.js"></script>
+
+    </body>
+</html>

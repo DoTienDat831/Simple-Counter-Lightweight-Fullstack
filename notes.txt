@@ -1,0 +1,22 @@
+Counter app
+Function:
+    + Count up
+    + Count down
+    + Reset
+    + Save
+    + Load
+
+Stack:
+    + Frontend: Vanilla JavaScript
+    + Backend: Node.js with Express.js.
+    + Database: SQLite.
+
+Design tool: Figma
+
+How it works:
+    + Save: Frontend sends a POST or PUT request; Express updates the SQLite file.
+    + Load: Frontend sends a GET request; Express reads the SQLite file and sends the number back.
+    + Reset: Frontend sends a POST request with a value of 0.
+
+node server.js
+run HTML
